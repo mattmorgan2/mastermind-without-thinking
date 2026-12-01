@@ -1,7 +1,12 @@
 """Experimental peg-by-peg, keep-correct-pegs method (no arrangement lists)."""
-def solve(n,k,feedback,*,force=True):
+def solve(n,k,feedback,*,force=True,variant="fewest-first"):
     if (n,k) not in ((5,8),(4,6)):
         raise ValueError("Supported settings: 5/8 and 4/6")
+    if variant not in ("original", "small-first", "large-first", "fewest-first"):
+        raise ValueError("Unknown peg-scan variant")
+    # Preserve the previous published algorithm as a reproducible control.
+    if not force:
+        variant="original"
     h=n//2; rows=[]; pairs=[]; locked=[None]*n; counts={}
     def play(row,why):
         g=tuple(row)
@@ -47,11 +52,17 @@ def solve(n,k,feedback,*,force=True):
     if null is None:
         # A one-dot pair contains exactly one peg, so either member is absent.
         a,b,w,t=next(p for p in pairs if p[3]==1)
-        q=counts[a] if a in counts else mono(a)
+        # For null discovery, use the smaller side of a single-dot row.
+        # Its full-row count test costs one move either way.
+        c=a+int(variant!="original" and n==5 and bool(w))
+        other=2*a+1-c
+        q=counts[c] if c in counts else mono(c)
         assert q in (0,1)
-        counts[a+1]=1-q
-        null=a if q==0 else a+1
-    for a,b,w,t in pairs:
+        counts[other]=1-q
+        null=c if q==0 else other
+    # Deal with simple rows before busier ones. Ties retain opening order.
+    ordered_pairs=sorted(pairs,key=lambda p:p[3]) if variant=="fewest-first" else pairs
+    for a,b,w,t in ordered_pairs:
         need=[b,w]  # index 0 = black, 1 = white on opening row
         found={a:0,a+1:0}
         ruled={a:set(),a+1:set()}
@@ -89,11 +100,32 @@ def solve(n,k,feedback,*,force=True):
                             for i in opts:lock(c,i)
                             changed=True;break
                 if not changed:return
-        # First color, then second. Within each color, slide left to right.
-        for c in (a,a+1):
+        # Within a color, slide left to right. A single-dot row uses
+        # the fixed two/three-peg rule, not a comparison of candidate sets.
+        order=(a,a+1)
+        if variant!="original" and n==5 and t==1:
+            large_first=variant in ("large-first","fewest-first")
+            if bool(w)!=large_first:
+                order=(a+1,a)
+        for c in order:
             while sum(need):
                 propagate()
                 if not sum(need):break
+                # Two remaining holes, one black and one white in this pair:
+                # choose first color in first hole, then fill the other hole
+                # to spend the opposite dot. Toggle both if necessary.
+                if variant!="original" and locked.count(None)==2 and need==[1,1]:
+                    i,j=[i for i,v in enumerate(locked) if v is None]
+                    g=locked.copy()
+                    g[i]=a
+                    g[j]=a if (i<h)!=(j<h) else a+1
+                    if tuple(g) not in [r[0] for r in rows]:
+                        exact,hit=play(g,'finish both holes')
+                        if exact==n:return rows
+                    g[i],g[j]=2*a+1-g[i],2*a+1-g[j]
+                    exact,hit=play(g,'invert both holes')
+                    assert exact==n,(rows,locked,need)
+                    return rows
                 opts=places(c)
                 if not opts:
                     if c not in counts:counts[c]=found[c]

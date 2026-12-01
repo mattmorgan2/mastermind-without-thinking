@@ -10,7 +10,7 @@ def equality_pattern(secret):
     names={}
     return tuple(names.setdefault(x,len(names)) for x in secret)
 
-def verify(n,k,limit,force):
+def verify(n,k,limit,force,variant="original"):
     histogram=Counter()
     failures=Counter()
     shape_totals=Counter()
@@ -20,7 +20,7 @@ def verify(n,k,limit,force):
         def feedback(guess):
             assert len(guess)==n and all(0<=c<k for c in guess)
             return oracle(secret,guess)
-        rows=solve(n,k,feedback,force=force)
+        rows=solve(n,k,feedback,force=force,variant=variant)
         assert rows[-1][0]==secret and rows[-1][1:3]==(n,0)
         assert len({r[0] for r in rows})==len(rows),rows
         length=len(rows)

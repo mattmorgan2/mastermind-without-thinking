@@ -1,4 +1,4 @@
-# Peg-by-peg experiments (second research iteration)
+# Peg-by-peg experiments
 
 This is a deterministic extension of Matt's actual play, observed in a game
 with the secret RYRPO. Unlike the worksheet methods, it never produces or
@@ -8,7 +8,60 @@ pegs, per-pair dot counts, and which slots have already been tested for the
 current color. The code is an experimental operationalization, not a claim
 that Matt follows exactly these rules in every situation.
 
-## Instructions
+## Latest refinement: fewest dots first (recommended)
+
+The default solver now uses these three mechanical refinements to the
+original instructions below:
+
+1. **Single-dot color choice:** for one black dot, start with the three-peg
+   color; for one white dot, start with the two-peg color. For classic
+   Mastermind the sides are equal, so keep the first-color rule. This applies
+   to the position scan, not necessarily to the monochrome null-discovery
+   test, which costs one move regardless of the color selected.
+2. **Row order:** after the opening sweep and null discovery, do the one-dot
+   rows first, then the two-dot rows, then three-dot rows, and so on.
+   Resolve ties from top to bottom; skip zero-dot rows. Use the *corrected*
+   totals after any over-capacity tests.
+3. **Two-hole finish:** when only two holes remain and the remaining pair has
+   one black and one white dot, put the first color in the leftmost empty
+   hole. Fill the other hole to spend the opposite original dot. If the
+   guess is wrong, change both pegs to the other color. If one of the
+   arrangements has already been submitted, do not repeat it.
+
+Why solve one-dot rows first? Every peg fixed eliminates a hole from the
+more complicated rows. A one-dot row is cheap to solve even with many
+holes open. Solving the busy rows first often wastes guesses probing holes
+that the easy rows would have filled for us.
+
+Why test the larger group first? If all five holes are available and a row
+has one dot, eliminating a three-hole group leaves only two instead of
+three. Under equal position probabilities, the mean number of single-peg
+tests to establish the position is 1.8 instead of 2.0.
+
+### Exhaustive comparison
+
+| Game | Variant | Mean | Max | Over limit |
+|---|---|---:|---:|---:|
+| Super | Smaller group first | 9.8755 | 13 | 412 |
+| Super | Larger group first | 9.7212 | 13 | 332 |
+| Super | **Larger group + fewest dots first** | **9.4722** | **12** | **0** |
+| Classic | Opening row order | 7.0270 | 9 | 0 |
+| Classic | Fewest dots first | 6.9190 | 9 | 0 |
+
+Super's new default finishes 856 secrets in exactly 12 guesses and all
+others in fewer. Every fixed secret is solved within twelve under *every*
+palette order because every relabeling is already included in the exhaustive
+test. Randomization is no longer needed for the guarantee.
+
+These numbers show that 13 was a limitation of the old rule, not a lower
+bound. They do not prove that twelve is optimal. No human usability trial
+has been conducted.
+
+Reproduce with `python verify_refinements.py`; the output is
+[peg-refinements-results.json](peg-refinements-results.json). The original
+method is still available with `variant="original"`.
+
+## Original instructions
 
 1. Sweep the palette in pairs: AABBB, CCDDD, EEFFF, GGHHH. Stop when the
    accumulated black and white dots total five. For classic use AABB, CCDD,
@@ -57,7 +110,7 @@ tests purple (rather than orange) in the fourth slot and submits the final
 answer in eight moves. It is deliberately deterministic, so all unplayed
 branches can be evaluated.
 
-## Independent exhaustive results
+## Original independent exhaustive results
 
 | Game | Method | Mean | Max | Over game limit |
 |---|---|---:|---:|---:|

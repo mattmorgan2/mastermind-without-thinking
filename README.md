@@ -8,7 +8,7 @@ This first version is **worksheet-assisted**, not yet a proven easy-to-memorize 
 
 ## Peg-by-peg method (no arrangement worksheet)
 
-A second research iteration follows the physical moves observed in Matt’s play: keep correct pegs, add one test peg, and fill forced holes. The forced-fill method solves **every Super secret in at most 13 guesses**, and 98.56% within 12. Classic requires at most 9. A uniform randomized palette order has a worst-secret probability of exceeding twelve of 1/21 for Super. See [instructions and results](peg-scan.md), [implementation](peg_scan.py), and [exhaustive output](peg-scan-results.json).
+**Recommended method:** keep correct pegs, add one test peg, fill forced holes, and work on the opening rows with the fewest dots first. For one-dot rows, test the larger group first. The new worksheet-free solver finishes **all 32,768 Super secrets within 12 guesses** (average 9.4722), and all 1,296 classic secrets within 9 (average 6.9190). The previous 13-guess strategy remains available for comparison. See [instructions and results](peg-scan.md), [implementation](peg_scan.py), and [exhaustive refinement results](peg-refinements-results.json).
 
 ## Worksheet results
 
@@ -16,10 +16,10 @@ A second research iteration follows the physical moves observed in Matt’s play
 |---|---|---:|---:|---:|---:|
 | Super (5 positions, 8 colors, 12 guesses) | Baseline | 32,768 | 9.6010 | 13 | 1,024 |
 | Super | Refined | 32,768 | 9.0931 | 12 | 0 |
-| Super | Worksheet (recommended) | 32,768 | 9.1474 | 12 | 0 |
+| Super | Worksheet | 32,768 | 9.1474 | 12 | 0 |
 | Classic (4 positions, 6 colors, 10 guesses) | Baseline | 1,296 | 6.9282 | 9 | 0 |
 | Classic | Refined | 1,296 | 6.6319 | 8 | 0 |
-| Classic | Worksheet (recommended) | 1,296 | 6.7307 | 8 | 0 |
+| Classic | Worksheet | 1,296 | 6.7307 | 8 | 0 |
 
 The simpler worksheet costs about 0.054 extra guesses on average for Super and 0.099 for classic compared with the refined rule. All guesses, including opening tests and the final successful answer, count. Means weight each possible secret equally.
 
@@ -38,7 +38,8 @@ python web_demo.py             # visual demo; open http://127.0.0.1:8000
 python -m unittest tests.py
 python verify.py               # reproduce results.json (all three variants, both settings)
 python make_cards.py           # regenerate the printable reference
-python verify_peg_scan.py      # independently verify both peg-scan variants
+python verify_peg_scan.py      # reproduce original peg-scan results
+python verify_refinements.py   # reproduce the new 12-guess guarantee
 ```
 
 ## Read more
