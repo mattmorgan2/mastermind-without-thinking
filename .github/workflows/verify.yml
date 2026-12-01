@@ -1,0 +1,14 @@
+name: Exhaustive verification
+on: [push, pull_request, workflow_dispatch]
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m unittest tests.py
+      - run: python verify.py --output reproduced.json
+      - run: diff results.json reproduced.json
+      - run: python make_cards.py && git diff --exit-code -- docs/
