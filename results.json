@@ -1,0 +1,2508 @@
+[
+  {
+    "positions": 4,
+    "colors": 6,
+    "variant": "baseline",
+    "limit": 10,
+    "codes": 1296,
+    "histogram": {
+      "1": 1,
+      "2": 2,
+      "3": 4,
+      "4": 29,
+      "5": 162,
+      "6": 338,
+      "7": 264,
+      "8": 304,
+      "9": 192
+    },
+    "mean": 6.9282407407407405,
+    "maximum": 9,
+    "over_limit": 0,
+    "failure_multiplicities": {},
+    "opening_deficit_codes": 126,
+    "worst_examples": [
+      {
+        "secret": [
+          0,
+          2,
+          0,
+          4
+        ],
+        "trace": [
+          [
+            [
+              0,
+              0,
+              1,
+              1
+            ],
+            1,
+            1,
+            "open pair"
+          ],
+          [
+            [
+              2,
+              2,
+              3,
+              3
+            ],
+            1,
+            0,
+            "open pair"
+          ],
+          [
+            [
+              4,
+              4,
+              5,
+              5
+            ],
+            0,
+            1,
+            "open pair"
+          ],
+          [
+            [
+              2,
+              2,
+              2,
+              2
+            ],
+            1,
+            0,
+            "count color to establish null"
+          ],
+          [
+            [
+              2,
+              3,
+              3,
+              3
+            ],
+            0,
+            1,
+            "split uncertain color slots with null"
+          ],
+          [
+            [
+              5,
+              3,
+              3,
+              3
+            ],
+            0,
+            0,
+            "split uncertain color slots with null"
+          ],
+          [
+            [
+              3,
+              3,
+              4,
+              3
+            ],
+            0,
+            1,
+            "split uncertain color slots with null"
+          ],
+          [
+            [
+              0,
+              0,
+              3,
+              3
+            ],
+            1,
+            1,
+            "split uncertain color slots with null"
+          ],
+          [
+            [
+              0,
+              2,
+              0,
+              4
+            ],
+            4,
+            0,
+            "fill resolved board"
+          ]
+        ]
+      },
+      {
+        "secret": [
+          0,
+          2,
+          0,
+          5
+        ],
+        "trace": [
+          [
+            [
+              0,
+              0,
+              1,
+              1
+            ],
+            1,
+            1,
+            "open pair"
+          ],
+          [
+            [
+              2,
+              2,
+              3,
+              3
+            ],
+            1,
+            0,
+            "open pair"
+          ],
+          [
+            [
+              4,
+              4,
+              5,
+              5
+            ],
+            1,
+            0,
+            "open pair"
+          ],
+          [
+            [
+              2,
+              2,
+              2,
+              2
+            ],
+            1,
+            0,
+            "count color to establish null"
+          ],
+          [
+            [
+              2,
+              3,
+              3,
+              3
+            ],
+            0,
+            1,
+            "split uncertain color slots with null"
+          ],
+          [
+            [
+              4,
+              3,
+              3,
+              3
+            ],
+            0,
+            0,
+            "split uncertain color slots with null"
+          ],
+          [
+            [
+              3,
+              3,
+              5,
+              3
+            ],
+            0,
+            1,
+            "split uncertain color slots with null"
+          ],
+          [
+            [
+              0,
+              0,
+              3,
+              3
+            ],
+            1,
+            1,
+            "split uncertain color slots with null"
+          ],
+          [
+            [
+              0,
+              2,
+              0,
+              5
+            ],
+            4,
+            0,
+            "fill resolved board"
+          ]
+        ]
+      },
+      {
+        "secret": [
+          0,
+          2,
+          2,
+          4
+        ],
+        "trace": [
+          [
+            [
+              0,
+              0,
+              1,
+              1
+            ],
+            1,
+            0,
+            "open pair"
+          ],
+          [
+            [
+              2,
+              2,
+              3,
+              3
+            ],
+            1,
+            1,
+            "open pair"
+          ],
+          [
+            [
+              4,
+              4,
+              5,
+              5
+            ],
+            0,
+            1,
+            "open pair"
+          ],
+          [
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            1,
+            0,
+            "count color to establish null"
+          ],
+          [
+            [
+              0,
+              1,
+              1,
+              1
+            ],
+            1,
+            0,
+            "split uncertain color slots with null"
+          ],
+          [
+            [
+              1,
+              5,
+              1,
+              1
+            ],
+            0,
+            0,
+            "split uncertain color slots with null"
+          ],
+          [
+            [
+              1,
+              1,
+              4,
+              1
+            ],
+            0,
+            1,
+            "split uncertain color slots with null"
+          ],
+          [
+            [
+              2,
+              2,
+              1,
+              1
+            ],
+            1,
+            1,
+            "split uncertain color slots with null"
+          ],
+          [
+            [
+              0,
+              2,
+              2,
+              4
+            ],
+            4,
+            0,
+            "fill resolved board"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "positions": 5,
+    "colors": 8,
+    "variant": "baseline",
+    "limit": 12,
+    "codes": 32768,
+    "histogram": {
+      "1": 1,
+      "2": 1,
+      "3": 2,
+      "4": 24,
+      "5": 121,
+      "6": 815,
+      "7": 2102,
+      "8": 4822,
+      "9": 7508,
+      "10": 7988,
+      "11": 5368,
+      "12": 2992,
+      "13": 1024
+    },
+    "mean": 9.60101318359375,
+    "maximum": 13,
+    "over_limit": 1024,
+    "failure_multiplicities": {
+      "2+1+1+1": 1024
+    },
+    "opening_deficit_codes": 2248,
+    "worst_examples": [
+      {
+        "secret": [
+          0,
+          2,
+          0,
+          4,
+          6
+        ],
+        "trace": [
+          [
+            [
+              0,
+              0,
+              1,
+              1,
+              1
+            ],
+            1,
+            1,
+            "open pair"
+          ],
+          [
+            [
+              2,
+              2,
+              3,
+              3,
+              3
+            ],
+            1,
+            0,
+            "open pair"
+          ],
+          [
+            [
+              4,
+              4,
+              5,
+              5,
+              5
+            ],
+            0,
+            1,
+            "open pair"
+          ],
+          [
+            [
+              6,
+              6,
+              7,
+              7,
+              7
+            ],
+            0,
+            1,
+            "open pair"
+          ],
+          [
+            [
+              2,
+              2,
+              2,
+              2,
+              2
+            ],
+            1,
+            0,
+            "count color to establish null"
+          ],
+          [
+            [
+              2,
+              3,
+              3,
+              3,
+              3
+            ],
+            0,
+            1,
+            "split uncertain color slots with null"
+          ],
+          [
+            [
+              5,
+              3,
+              3,
+              3,
+              3
+            ],
+            0,
+            0,
+            "split uncertain color slots with null"
+          ],
+          [
+            [
+              3,
+              3,
+              4,
+              4,
+              3
+            ],
+            1,
+            0,
+            "split uncertain color slots with null"
+          ],
+          [
+            [
+              3,
+              3,
+              4,
+              3,
+              3
+            ],
+            0,
+            1,
+            "split uncertain color slots with null"
+          ],
+          [
+            [
+              7,
+              3,
+              3,
+              3,
+              3
+            ],
+            0,
+            0,
+            "split uncertain color slots with null"
+          ],
+          [
+            [
+              3,
+              3,
+              6,
+              3,
+              3
+            ],
+            0,
+            1,
+            "split uncertain color slots with null"
+          ],
+          [
+            [
+              0,
+              0,
+              3,
+              3,
+              3
+            ],
+            1,
+            1,
+            "split uncertain color slots with null"
+          ],
+          [
+            [
+              0,
+              2,
+              0,
+              4,
+              6
+            ],
+            5,
+            0,
+            "fill resolved board"
+          ]
+        ]
+      },
+      {
+        "secret": [
+          0,
+          2,
+          0,
+          4,
+          7
+        ],
+        "trace": [
+          [
+            [
+              0,
+              0,
+              1,
+              1,
+              1
+            ],
+            1,
+            1,
+            "open pair"
+          ],
+          [
+            [
+              2,
+              2,
+              3,
+              3,
+              3
+            ],
+            1,
+            0,
+            "open pair"
+          ],
+          [
+            [
+              4,
+              4,
+              5,
+              5,
+              5
+            ],
+            0,
+            1,
+            "open pair"
+          ],
+          [
+            [
+              6,
+              6,
+              7,
+              7,
+              7
+            ],
+            1,
+            0,
+            "open pair"
+          ],
+          [
+            [
+              2,
+              2,
+              2,
+              2,
+              2
+            ],
+            1,
+            0,
+            "count color to establish null"
+          ],
+          [
+            [
+              2,
+              3,
+              3,
+              3,
+              3
+            ],
+            0,
+            1,
+            "split uncertain color slots with null"
+          ],
+          [
+            [
+              5,
+              3,
+              3,
+              3,
+              3
+            ],
+            0,
+            0,
+            "split uncertain color slots with null"
+          ],
+          [
+            [
+              3,
+              3,
+              4,
+              4,
+              3
+            ],
+            1,
+            0,
+            "split uncertain color slots with null"
+          ],
+          [
+            [
+              3,
+              3,
+              4,
+              3,
+              3
+            ],
+            0,
+            1,
+            "split uncertain color slots with null"
+          ],
+          [
+            [
+              6,
+              3,
+              3,
+              3,
+              3
+            ],
+            0,
+            0,
+            "split uncertain color slots with null"
+          ],
+          [
+            [
+              3,
+              3,
+              7,
+              3,
+              3
+            ],
+            0,
+            1,
+            "split uncertain color slots with null"
+          ],
+          [
+            [
+              0,
+              0,
+              3,
+              3,
+              3
+            ],
+            1,
+            1,
+            "split uncertain color slots with null"
+          ],
+          [
+            [
+              0,
+              2,
+              0,
+              4,
+              7
+            ],
+            5,
+            0,
+            "fill resolved board"
+          ]
+        ]
+      },
+      {
+        "secret": [
+          0,
+          2,
+          0,
+          5,
+          6
+        ],
+        "trace": [
+          [
+            [
+              0,
+              0,
+              1,
+              1,
+              1
+            ],
+            1,
+            1,
+            "open pair"
+          ],
+          [
+            [
+              2,
+              2,
+              3,
+              3,
+              3
+            ],
+            1,
+            0,
+            "open pair"
+          ],
+          [
+            [
+              4,
+              4,
+              5,
+              5,
+              5
+            ],
+            1,
+            0,
+            "open pair"
+          ],
+          [
+            [
+              6,
+              6,
+              7,
+              7,
+              7
+            ],
+            0,
+            1,
+            "open pair"
+          ],
+          [
+            [
+              2,
+              2,
+              2,
+              2,
+              2
+            ],
+            1,
+            0,
+            "count color to establish null"
+          ],
+          [
+            [
+              2,
+              3,
+              3,
+              3,
+              3
+            ],
+            0,
+            1,
+            "split uncertain color slots with null"
+          ],
+          [
+            [
+              4,
+              3,
+              3,
+              3,
+              3
+            ],
+            0,
+            0,
+            "split uncertain color slots with null"
+          ],
+          [
+            [
+              3,
+              3,
+              5,
+              5,
+              3
+            ],
+            1,
+            0,
+            "split uncertain color slots with null"
+          ],
+          [
+            [
+              3,
+              3,
+              5,
+              3,
+              3
+            ],
+            0,
+            1,
+            "split uncertain color slots with null"
+          ],
+          [
+            [
+              7,
+              3,
+              3,
+              3,
+              3
+            ],
+            0,
+            0,
+            "split uncertain color slots with null"
+          ],
+          [
+            [
+              3,
+              3,
+              6,
+              3,
+              3
+            ],
+            0,
+            1,
+            "split uncertain color slots with null"
+          ],
+          [
+            [
+              0,
+              0,
+              3,
+              3,
+              3
+            ],
+            1,
+            1,
+            "split uncertain color slots with null"
+          ],
+          [
+            [
+              0,
+              2,
+              0,
+              5,
+              6
+            ],
+            5,
+            0,
+            "fill resolved board"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "positions": 4,
+    "colors": 6,
+    "variant": "refined",
+    "limit": 10,
+    "codes": 1296,
+    "histogram": {
+      "1": 1,
+      "2": 2,
+      "3": 4,
+      "4": 29,
+      "5": 162,
+      "6": 338,
+      "7": 456,
+      "8": 304
+    },
+    "mean": 6.631944444444445,
+    "maximum": 8,
+    "over_limit": 0,
+    "failure_multiplicities": {},
+    "opening_deficit_codes": 126,
+    "worst_examples": [
+      {
+        "secret": [
+          0,
+          1,
+          2,
+          4
+        ],
+        "trace": [
+          [
+            [
+              0,
+              0,
+              1,
+              1
+            ],
+            1,
+            1,
+            "open pair"
+          ],
+          [
+            [
+              2,
+              2,
+              3,
+              3
+            ],
+            0,
+            1,
+            "open pair"
+          ],
+          [
+            [
+              4,
+              4,
+              5,
+              5
+            ],
+            0,
+            1,
+            "open pair"
+          ],
+          [
+            [
+              2,
+              2,
+              2,
+              2
+            ],
+            1,
+            0,
+            "count color to establish null"
+          ],
+          [
+            [
+              3,
+              3,
+              2,
+              3
+            ],
+            1,
+            0,
+            "split uncertain color slots with null"
+          ],
+          [
+            [
+              5,
+              3,
+              3,
+              3
+            ],
+            0,
+            0,
+            "split uncertain color slots with null"
+          ],
+          [
+            [
+              0,
+              3,
+              3,
+              3
+            ],
+            1,
+            0,
+            "split uncertain color slots with null"
+          ],
+          [
+            [
+              0,
+              1,
+              2,
+              4
+            ],
+            4,
+            0,
+            "fill resolved board"
+          ]
+        ]
+      },
+      {
+        "secret": [
+          0,
+          1,
+          2,
+          5
+        ],
+        "trace": [
+          [
+            [
+              0,
+              0,
+              1,
+              1
+            ],
+            1,
+            1,
+            "open pair"
+          ],
+          [
+            [
+              2,
+              2,
+              3,
+              3
+            ],
+            0,
+            1,
+            "open pair"
+          ],
+          [
+            [
+              4,
+              4,
+              5,
+              5
+            ],
+            1,
+            0,
+            "open pair"
+          ],
+          [
+            [
+              2,
+              2,
+              2,
+              2
+            ],
+            1,
+            0,
+            "count color to establish null"
+          ],
+          [
+            [
+              3,
+              3,
+              2,
+              3
+            ],
+            1,
+            0,
+            "split uncertain color slots with null"
+          ],
+          [
+            [
+              4,
+              3,
+              3,
+              3
+            ],
+            0,
+            0,
+            "split uncertain color slots with null"
+          ],
+          [
+            [
+              0,
+              3,
+              3,
+              3
+            ],
+            1,
+            0,
+            "split uncertain color slots with null"
+          ],
+          [
+            [
+              0,
+              1,
+              2,
+              5
+            ],
+            4,
+            0,
+            "fill resolved board"
+          ]
+        ]
+      },
+      {
+        "secret": [
+          0,
+          1,
+          3,
+          4
+        ],
+        "trace": [
+          [
+            [
+              0,
+              0,
+              1,
+              1
+            ],
+            1,
+            1,
+            "open pair"
+          ],
+          [
+            [
+              2,
+              2,
+              3,
+              3
+            ],
+            1,
+            0,
+            "open pair"
+          ],
+          [
+            [
+              4,
+              4,
+              5,
+              5
+            ],
+            0,
+            1,
+            "open pair"
+          ],
+          [
+            [
+              2,
+              2,
+              2,
+              2
+            ],
+            0,
+            0,
+            "count color to establish null"
+          ],
+          [
+            [
+              2,
+              2,
+              3,
+              2
+            ],
+            1,
+            0,
+            "split uncertain color slots with null"
+          ],
+          [
+            [
+              5,
+              2,
+              2,
+              2
+            ],
+            0,
+            0,
+            "split uncertain color slots with null"
+          ],
+          [
+            [
+              0,
+              2,
+              2,
+              2
+            ],
+            1,
+            0,
+            "split uncertain color slots with null"
+          ],
+          [
+            [
+              0,
+              1,
+              3,
+              4
+            ],
+            4,
+            0,
+            "fill resolved board"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "positions": 5,
+    "colors": 8,
+    "variant": "refined",
+    "limit": 12,
+    "codes": 32768,
+    "histogram": {
+      "1": 1,
+      "2": 1,
+      "3": 2,
+      "4": 28,
+      "5": 169,
+      "6": 967,
+      "7": 2798,
+      "8": 6254,
+      "9": 9248,
+      "10": 8724,
+      "11": 3808,
+      "12": 768
+    },
+    "mean": 9.09307861328125,
+    "maximum": 12,
+    "over_limit": 0,
+    "failure_multiplicities": {},
+    "opening_deficit_codes": 2248,
+    "worst_examples": [
+      {
+        "secret": [
+          0,
+          1,
+          2,
+          5,
+          6
+        ],
+        "trace": [
+          [
+            [
+              0,
+              0,
+              1,
+              1,
+              1
+            ],
+            1,
+            1,
+            "open pair"
+          ],
+          [
+            [
+              2,
+              2,
+              3,
+              3,
+              3
+            ],
+            0,
+            1,
+            "open pair"
+          ],
+          [
+            [
+              4,
+              4,
+              5,
+              5,
+              5
+            ],
+            1,
+            0,
+            "open pair"
+          ],
+          [
+            [
+              6,
+              6,
+              7,
+              7,
+              7
+            ],
+            0,
+            1,
+            "open pair"
+          ],
+          [
+            [
+              2,
+              2,
+              2,
+              2,
+              2
+            ],
+            1,
+            0,
+            "count color to establish null"
+          ],
+          [
+            [
+              3,
+              3,
+              2,
+              2,
+              3
+            ],
+            1,
+            0,
+            "split uncertain color slots with null"
+          ],
+          [
+            [
+              3,
+              3,
+              2,
+              3,
+              3
+            ],
+            1,
+            0,
+            "split uncertain color slots with null"
+          ],
+          [
+            [
+              4,
+              3,
+              3,
+              3,
+              3
+            ],
+            0,
+            0,
+            "split uncertain color slots with null"
+          ],
+          [
+            [
+              3,
+              3,
+              3,
+              5,
+              3
+            ],
+            1,
+            0,
+            "split uncertain color slots with null"
+          ],
+          [
+            [
+              7,
+              3,
+              3,
+              3,
+              3
+            ],
+            0,
+            0,
+            "split uncertain color slots with null"
+          ],
+          [
+            [
+              0,
+              3,
+              3,
+              3,
+              3
+            ],
+            1,
+            0,
+            "split uncertain color slots with null"
+          ],
+          [
+            [
+              0,
+              1,
+              2,
+              5,
+              6
+            ],
+            5,
+            0,
+            "fill resolved board"
+          ]
+        ]
+      },
+      {
+        "secret": [
+          0,
+          1,
+          2,
+          5,
+          7
+        ],
+        "trace": [
+          [
+            [
+              0,
+              0,
+              1,
+              1,
+              1
+            ],
+            1,
+            1,
+            "open pair"
+          ],
+          [
+            [
+              2,
+              2,
+              3,
+              3,
+              3
+            ],
+            0,
+            1,
+            "open pair"
+          ],
+          [
+            [
+              4,
+              4,
+              5,
+              5,
+              5
+            ],
+            1,
+            0,
+            "open pair"
+          ],
+          [
+            [
+              6,
+              6,
+              7,
+              7,
+              7
+            ],
+            1,
+            0,
+            "open pair"
+          ],
+          [
+            [
+              2,
+              2,
+              2,
+              2,
+              2
+            ],
+            1,
+            0,
+            "count color to establish null"
+          ],
+          [
+            [
+              3,
+              3,
+              2,
+              2,
+              3
+            ],
+            1,
+            0,
+            "split uncertain color slots with null"
+          ],
+          [
+            [
+              3,
+              3,
+              2,
+              3,
+              3
+            ],
+            1,
+            0,
+            "split uncertain color slots with null"
+          ],
+          [
+            [
+              4,
+              3,
+              3,
+              3,
+              3
+            ],
+            0,
+            0,
+            "split uncertain color slots with null"
+          ],
+          [
+            [
+              3,
+              3,
+              3,
+              5,
+              3
+            ],
+            1,
+            0,
+            "split uncertain color slots with null"
+          ],
+          [
+            [
+              6,
+              3,
+              3,
+              3,
+              3
+            ],
+            0,
+            0,
+            "split uncertain color slots with null"
+          ],
+          [
+            [
+              0,
+              3,
+              3,
+              3,
+              3
+            ],
+            1,
+            0,
+            "split uncertain color slots with null"
+          ],
+          [
+            [
+              0,
+              1,
+              2,
+              5,
+              7
+            ],
+            5,
+            0,
+            "fill resolved board"
+          ]
+        ]
+      },
+      {
+        "secret": [
+          0,
+          1,
+          2,
+          6,
+          5
+        ],
+        "trace": [
+          [
+            [
+              0,
+              0,
+              1,
+              1,
+              1
+            ],
+            1,
+            1,
+            "open pair"
+          ],
+          [
+            [
+              2,
+              2,
+              3,
+              3,
+              3
+            ],
+            0,
+            1,
+            "open pair"
+          ],
+          [
+            [
+              4,
+              4,
+              5,
+              5,
+              5
+            ],
+            1,
+            0,
+            "open pair"
+          ],
+          [
+            [
+              6,
+              6,
+              7,
+              7,
+              7
+            ],
+            0,
+            1,
+            "open pair"
+          ],
+          [
+            [
+              2,
+              2,
+              2,
+              2,
+              2
+            ],
+            1,
+            0,
+            "count color to establish null"
+          ],
+          [
+            [
+              3,
+              3,
+              2,
+              2,
+              3
+            ],
+            1,
+            0,
+            "split uncertain color slots with null"
+          ],
+          [
+            [
+              3,
+              3,
+              2,
+              3,
+              3
+            ],
+            1,
+            0,
+            "split uncertain color slots with null"
+          ],
+          [
+            [
+              4,
+              3,
+              3,
+              3,
+              3
+            ],
+            0,
+            0,
+            "split uncertain color slots with null"
+          ],
+          [
+            [
+              3,
+              3,
+              3,
+              5,
+              3
+            ],
+            0,
+            1,
+            "split uncertain color slots with null"
+          ],
+          [
+            [
+              7,
+              3,
+              3,
+              3,
+              3
+            ],
+            0,
+            0,
+            "split uncertain color slots with null"
+          ],
+          [
+            [
+              0,
+              3,
+              3,
+              3,
+              3
+            ],
+            1,
+            0,
+            "split uncertain color slots with null"
+          ],
+          [
+            [
+              0,
+              1,
+              2,
+              6,
+              5
+            ],
+            5,
+            0,
+            "fill resolved board"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "positions": 4,
+    "colors": 6,
+    "variant": "worksheet",
+    "limit": 10,
+    "codes": 1296,
+    "histogram": {
+      "1": 1,
+      "2": 2,
+      "3": 4,
+      "4": 21,
+      "5": 190,
+      "6": 298,
+      "7": 356,
+      "8": 424
+    },
+    "mean": 6.73070987654321,
+    "maximum": 8,
+    "over_limit": 0,
+    "failure_multiplicities": {},
+    "opening_deficit_codes": 126,
+    "worst_examples": [
+      {
+        "secret": [
+          0,
+          0,
+          2,
+          4
+        ],
+        "trace": [
+          [
+            [
+              0,
+              0,
+              1,
+              1
+            ],
+            2,
+            0,
+            "open pair"
+          ],
+          [
+            [
+              2,
+              2,
+              3,
+              3
+            ],
+            0,
+            1,
+            "open pair"
+          ],
+          [
+            [
+              4,
+              4,
+              5,
+              5
+            ],
+            0,
+            1,
+            "open pair"
+          ],
+          [
+            [
+              2,
+              2,
+              2,
+              2
+            ],
+            1,
+            0,
+            "count color to establish null"
+          ],
+          [
+            [
+              3,
+              3,
+              2,
+              3
+            ],
+            1,
+            0,
+            "split uncertain color slots with null"
+          ],
+          [
+            [
+              0,
+              3,
+              3,
+              3
+            ],
+            1,
+            0,
+            "split uncertain color slots with null"
+          ],
+          [
+            [
+              3,
+              0,
+              3,
+              3
+            ],
+            1,
+            0,
+            "split uncertain color slots with null"
+          ],
+          [
+            [
+              0,
+              0,
+              2,
+              4
+            ],
+            4,
+            0,
+            "fill resolved board"
+          ]
+        ]
+      },
+      {
+        "secret": [
+          0,
+          0,
+          2,
+          5
+        ],
+        "trace": [
+          [
+            [
+              0,
+              0,
+              1,
+              1
+            ],
+            2,
+            0,
+            "open pair"
+          ],
+          [
+            [
+              2,
+              2,
+              3,
+              3
+            ],
+            0,
+            1,
+            "open pair"
+          ],
+          [
+            [
+              4,
+              4,
+              5,
+              5
+            ],
+            1,
+            0,
+            "open pair"
+          ],
+          [
+            [
+              2,
+              2,
+              2,
+              2
+            ],
+            1,
+            0,
+            "count color to establish null"
+          ],
+          [
+            [
+              3,
+              3,
+              2,
+              3
+            ],
+            1,
+            0,
+            "split uncertain color slots with null"
+          ],
+          [
+            [
+              0,
+              3,
+              3,
+              3
+            ],
+            1,
+            0,
+            "split uncertain color slots with null"
+          ],
+          [
+            [
+              3,
+              0,
+              3,
+              3
+            ],
+            1,
+            0,
+            "split uncertain color slots with null"
+          ],
+          [
+            [
+              0,
+              0,
+              2,
+              5
+            ],
+            4,
+            0,
+            "fill resolved board"
+          ]
+        ]
+      },
+      {
+        "secret": [
+          0,
+          0,
+          3,
+          4
+        ],
+        "trace": [
+          [
+            [
+              0,
+              0,
+              1,
+              1
+            ],
+            2,
+            0,
+            "open pair"
+          ],
+          [
+            [
+              2,
+              2,
+              3,
+              3
+            ],
+            1,
+            0,
+            "open pair"
+          ],
+          [
+            [
+              4,
+              4,
+              5,
+              5
+            ],
+            0,
+            1,
+            "open pair"
+          ],
+          [
+            [
+              2,
+              2,
+              2,
+              2
+            ],
+            0,
+            0,
+            "count color to establish null"
+          ],
+          [
+            [
+              2,
+              2,
+              3,
+              2
+            ],
+            1,
+            0,
+            "split uncertain color slots with null"
+          ],
+          [
+            [
+              0,
+              2,
+              2,
+              2
+            ],
+            1,
+            0,
+            "split uncertain color slots with null"
+          ],
+          [
+            [
+              2,
+              0,
+              2,
+              2
+            ],
+            1,
+            0,
+            "split uncertain color slots with null"
+          ],
+          [
+            [
+              0,
+              0,
+              3,
+              4
+            ],
+            4,
+            0,
+            "fill resolved board"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "positions": 5,
+    "colors": 8,
+    "variant": "worksheet",
+    "limit": 12,
+    "codes": 32768,
+    "histogram": {
+      "1": 1,
+      "2": 1,
+      "3": 3,
+      "4": 24,
+      "5": 175,
+      "6": 957,
+      "7": 2685,
+      "8": 6076,
+      "9": 9246,
+      "10": 8352,
+      "11": 4096,
+      "12": 1152
+    },
+    "mean": 9.14739990234375,
+    "maximum": 12,
+    "over_limit": 0,
+    "failure_multiplicities": {},
+    "opening_deficit_codes": 2248,
+    "worst_examples": [
+      {
+        "secret": [
+          0,
+          0,
+          2,
+          5,
+          6
+        ],
+        "trace": [
+          [
+            [
+              0,
+              0,
+              1,
+              1,
+              1
+            ],
+            2,
+            0,
+            "open pair"
+          ],
+          [
+            [
+              2,
+              2,
+              3,
+              3,
+              3
+            ],
+            0,
+            1,
+            "open pair"
+          ],
+          [
+            [
+              4,
+              4,
+              5,
+              5,
+              5
+            ],
+            1,
+            0,
+            "open pair"
+          ],
+          [
+            [
+              6,
+              6,
+              7,
+              7,
+              7
+            ],
+            0,
+            1,
+            "open pair"
+          ],
+          [
+            [
+              2,
+              2,
+              2,
+              2,
+              2
+            ],
+            1,
+            0,
+            "count color to establish null"
+          ],
+          [
+            [
+              3,
+              3,
+              2,
+              3,
+              2
+            ],
+            1,
+            0,
+            "split uncertain color slots with null"
+          ],
+          [
+            [
+              3,
+              3,
+              2,
+              3,
+              3
+            ],
+            1,
+            0,
+            "split uncertain color slots with null"
+          ],
+          [
+            [
+              4,
+              3,
+              3,
+              3,
+              3
+            ],
+            0,
+            0,
+            "split uncertain color slots with null"
+          ],
+          [
+            [
+              3,
+              3,
+              3,
+              5,
+              3
+            ],
+            1,
+            0,
+            "split uncertain color slots with null"
+          ],
+          [
+            [
+              0,
+              3,
+              3,
+              3,
+              3
+            ],
+            1,
+            0,
+            "split uncertain color slots with null"
+          ],
+          [
+            [
+              3,
+              0,
+              3,
+              3,
+              3
+            ],
+            1,
+            0,
+            "split uncertain color slots with null"
+          ],
+          [
+            [
+              0,
+              0,
+              2,
+              5,
+              6
+            ],
+            5,
+            0,
+            "fill resolved board"
+          ]
+        ]
+      },
+      {
+        "secret": [
+          0,
+          0,
+          2,
+          5,
+          7
+        ],
+        "trace": [
+          [
+            [
+              0,
+              0,
+              1,
+              1,
+              1
+            ],
+            2,
+            0,
+            "open pair"
+          ],
+          [
+            [
+              2,
+              2,
+              3,
+              3,
+              3
+            ],
+            0,
+            1,
+            "open pair"
+          ],
+          [
+            [
+              4,
+              4,
+              5,
+              5,
+              5
+            ],
+            1,
+            0,
+            "open pair"
+          ],
+          [
+            [
+              6,
+              6,
+              7,
+              7,
+              7
+            ],
+            1,
+            0,
+            "open pair"
+          ],
+          [
+            [
+              2,
+              2,
+              2,
+              2,
+              2
+            ],
+            1,
+            0,
+            "count color to establish null"
+          ],
+          [
+            [
+              3,
+              3,
+              2,
+              3,
+              2
+            ],
+            1,
+            0,
+            "split uncertain color slots with null"
+          ],
+          [
+            [
+              3,
+              3,
+              2,
+              3,
+              3
+            ],
+            1,
+            0,
+            "split uncertain color slots with null"
+          ],
+          [
+            [
+              4,
+              3,
+              3,
+              3,
+              3
+            ],
+            0,
+            0,
+            "split uncertain color slots with null"
+          ],
+          [
+            [
+              3,
+              3,
+              3,
+              5,
+              3
+            ],
+            1,
+            0,
+            "split uncertain color slots with null"
+          ],
+          [
+            [
+              0,
+              3,
+              3,
+              3,
+              3
+            ],
+            1,
+            0,
+            "split uncertain color slots with null"
+          ],
+          [
+            [
+              3,
+              0,
+              3,
+              3,
+              3
+            ],
+            1,
+            0,
+            "split uncertain color slots with null"
+          ],
+          [
+            [
+              0,
+              0,
+              2,
+              5,
+              7
+            ],
+            5,
+            0,
+            "fill resolved board"
+          ]
+        ]
+      },
+      {
+        "secret": [
+          0,
+          0,
+          2,
+          6,
+          5
+        ],
+        "trace": [
+          [
+            [
+              0,
+              0,
+              1,
+              1,
+              1
+            ],
+            2,
+            0,
+            "open pair"
+          ],
+          [
+            [
+              2,
+              2,
+              3,
+              3,
+              3
+            ],
+            0,
+            1,
+            "open pair"
+          ],
+          [
+            [
+              4,
+              4,
+              5,
+              5,
+              5
+            ],
+            1,
+            0,
+            "open pair"
+          ],
+          [
+            [
+              6,
+              6,
+              7,
+              7,
+              7
+            ],
+            0,
+            1,
+            "open pair"
+          ],
+          [
+            [
+              2,
+              2,
+              2,
+              2,
+              2
+            ],
+            1,
+            0,
+            "count color to establish null"
+          ],
+          [
+            [
+              3,
+              3,
+              2,
+              3,
+              2
+            ],
+            1,
+            0,
+            "split uncertain color slots with null"
+          ],
+          [
+            [
+              3,
+              3,
+              2,
+              3,
+              3
+            ],
+            1,
+            0,
+            "split uncertain color slots with null"
+          ],
+          [
+            [
+              4,
+              3,
+              3,
+              3,
+              3
+            ],
+            0,
+            0,
+            "split uncertain color slots with null"
+          ],
+          [
+            [
+              3,
+              3,
+              3,
+              5,
+              3
+            ],
+            0,
+            1,
+            "split uncertain color slots with null"
+          ],
+          [
+            [
+              0,
+              3,
+              3,
+              3,
+              3
+            ],
+            1,
+            0,
+            "split uncertain color slots with null"
+          ],
+          [
+            [
+              3,
+              0,
+              3,
+              3,
+              3
+            ],
+            1,
+            0,
+            "split uncertain color slots with null"
+          ],
+          [
+            [
+              0,
+              0,
+              2,
+              6,
+              5
+            ],
+            5,
+            0,
+            "fill resolved board"
+          ]
+        ]
+      }
+    ]
+  }
+]
