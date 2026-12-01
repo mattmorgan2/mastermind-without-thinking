@@ -6,7 +6,11 @@ An experimental, human-oriented strategy for Mastermind. The aim is to make the 
 
 This first version is **worksheet-assisted**, not yet a proven easy-to-memorize mental algorithm. It uses small, fixed reference tables for two colors at a time, crossing off impossible placements and making controlled experiments with an absent color. It never enumerates complete candidate codes, evaluates all possible guesses, or uses a solver's secret. No human usability trial has been conducted.
 
-## Results
+## Peg-by-peg method (no arrangement worksheet)
+
+A second research iteration follows the physical moves observed in Matt’s play: keep correct pegs, add one test peg, and fill forced holes. The forced-fill method solves **every Super secret in at most 13 guesses**, and 98.56% within 12. Classic requires at most 9. A uniform randomized palette order has a worst-secret probability of exceeding twelve of 1/21 for Super. See [instructions and results](peg-scan.md), [implementation](peg_scan.py), and [exhaustive output](peg-scan-results.json).
+
+## Worksheet results
 
 | Game | Strategy | Codes | Mean guesses | Maximum | Over game limit |
 |---|---|---:|---:|---:|---:|
@@ -34,6 +38,7 @@ python web_demo.py             # visual demo; open http://127.0.0.1:8000
 python -m unittest tests.py
 python verify.py               # reproduce results.json (all three variants, both settings)
 python make_cards.py           # regenerate the printable reference
+python verify_peg_scan.py      # independently verify both peg-scan variants
 ```
 
 ## Read more
